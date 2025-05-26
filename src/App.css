@@ -1,0 +1,38 @@
+header {
+  height: 100px;
+  background-color: #333333;
+}
+
+main h1 {
+  color: white;
+  font-size: 30px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.box {
+  width: 300px;
+  height: 300px;
+  border: 7px solid #e30413;
+  margin-left: 200px;
+  margin-top: 50px;
+}
+
+.box h2 {
+  font-size: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+  text-align: left;
+  line-height: 25px;
+  padding: 20px;
+}
+
+.box h3 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+  text-align: left;
+  padding-left: 20px;
+  padding-top: 130px;
+}
