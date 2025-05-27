@@ -11,12 +11,22 @@ main h1 {
   text-align: center;
   padding-top: 40px;
 }
+.wrapper {
+  width: 1100px;
+  margin: 0px auto;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
 
 .box {
   width: 300px;
   height: 300px;
 
-  margin-left: 200px;
   margin-top: 50px;
 }
 
